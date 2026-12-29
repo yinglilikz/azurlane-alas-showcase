@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 ![碧蓝航线自动化方案](docs/img/banner.svg)
 
 本项目在 Apple 芯片 Mac 上运行 [AzurLaneAutoScript](https://github.com/LmeSzinc/AzurLaneAutoScript)（ALAS），实现《碧蓝航线》国服的日常自动化，并在其基础上增加本地补丁、运行监控、船坞与仓库扫描、装备分配与攻略笔记。
